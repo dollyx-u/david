@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love 💖</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #ffe4e1, #fff0f5);
+    overflow-x: hidden;
+  }
+  .section {
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+  }
+  h1, h2 {
+    color: #ff1493;
+    margin-bottom: 20px;
+  }
+  h1 { font-size: 48px; }
+  h2 { font-size: 32px; }
+  p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+  }
+  img {
+    max-width: 90%;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+  }
+  img:hover { transform: scale(1.05); }
+  button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border:none;
+    border-radius:10px;
+    background-color:#ff69b4;
+    color:white;
+    cursor:pointer;
+    margin-top: 15px;
+    transition: transform 0.2s;
+  }
+  button:hover { transform: scale(1.05); }
+  #surpriseMsg {
+    display:none;
+    font-size: 22px;
+    margin-top: 20px;
+    color:#ff1493;
+  }
+
+  /* Countdown */
+  #countdownContainer {
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px 0;
+  }
+  .countBox {
+    background: #ff69b4;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px 25px;
+    border-radius: 15px;
+    min-width: 90px;
+    animation: pulse 1s infinite alternate, rainbow 3s infinite linear;
+    text-align: center;
+  }
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+  }
+  @keyframes rainbow {
+    0% { color: #ff0000; }
+    14% { color: #ff7f00; }
+    28% { color: #ffff00; }
+    42% { color: #00ff00; }
+    57% { color: #0000ff; }
+    71% { color: #4b0082; }
+    85% { color: #8b00ff; }
+    100% { color: #ff0000; }
+  }
+
+  /* Fade-in animations */
+  .fade-in { opacity: 0; animation: fadeIn 2s forwards; }
+  .fade-in-delay { opacity: 0; animation: fadeIn 2s forwards; animation-delay: 1s; }
+  @keyframes fadeIn { to { opacity: 1; } }
+
+  /* Floating hearts & balloons */
+  .heart, .balloon {
+    position: absolute;
+    font-size: 24px;
+    animation: float 8s infinite;
+    opacity: 0.8;
+  }
+  .balloon { font-size: 36px; animation: floatBalloon 10s infinite linear; }
+  @keyframes float {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    50% { transform: translateY(-200px) rotate(180deg); opacity: 0.6; }
+    100% { transform: translateY(-400px) rotate(360deg); opacity: 0; }
+  }
+  @keyframes floatBalloon {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-600px) rotate(360deg); opacity: 0; }
+  }
+
+  /* Confetti */
+  .confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background-color: #ff69b4;
+    top: 0;
+    z-index: 9999;
+    opacity: 0.7;
+    pointer-events: none;
+    animation: fall 3s linear forwards;
+  }
+  @keyframes fall {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(100vh) rotate(360deg); }
+  }
+
+  /* Play Music Button */
+  #playMusicBtn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    padding: 10px 20px;
+    background: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 10000;
+  }
+</style>
+</head>
+<body>
+
+<!-- Play Music Button -->
+<button id="playMusicBtn">Play Music 🎵</button>
+<audio id="bgMusic" loop>
+  <source src="music.mp4" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<!-- Floating Hearts -->
+<div class="heart" style="left:5%;">❤️</div>
+<div class="heart" style="left:25%;">💖</div>
+<div class="heart" style="left:45%;">💘</div>
+<div class="heart" style="left:65%;">💞</div>
+<div class="heart" style="left:85%;">💝</div>
+
+<!-- Section 1 -->
+<div class="section" style="background: linear-gradient(to right, #ffe4e1, #ffb6c1);">
+  <h1 class="fade-in">To My Amazing Handsome Love 💛</h1>
+  <h2 class="fade-in" style="animation-delay:0.5s;">Welcome My Love 💛</h2>
+  <img src="b.jpeg" alt="Our First Memory">
+  <p class="fade-in-delay" style="animation-delay:1s;">
+    Ndagushimira ko uri umuntu mwiza kandi ndagushimira ko mu myaka tumaranye utigeze utuma ndira, ahubwo wampozaga amarira. I love you, even though I don’t say it often. Thank you for being such a kind person who can make me sit for 2 hours and listen to your story without getting tired. I can’t get enough of you. 💛
+  </p>
+</div>
+
+<!-- Section 2 -->
+<div class="section" style="background: linear-gradient(to right, #fddde6, #ffe0f0);">
+  <h2 class="fade-in">Our Memories Together 💕</h2>
+  <img src="a.jpeg" alt="Favorite Memory">
+  <p class="fade-in-delay" style="animation-delay:1s;">
+    I love the way you always make ordinary moments feel special. From our silly jokes to our deep conversations, every moment with you is a memory I treasure. You have a way of making me feel seen, heard, and loved in ways I can’t even put into words.
+  </p>
+</div>
+
+<!-- Section 3 -->
+<div class="section" style="background: linear-gradient(to right, #ffe0f0, #ffccf0);">
+  <h2 class="fade-in">For You 💖</h2>
+  
+  <p class="fade-in-delay" style="animation-delay:1s;">
+    You are such an amazing person, full of kindness and patience. Every time I’m with you, I feel lucky beyond words.
+</div>
+
+<!-- Section 4: Countdown & Surprise -->
+<div class="section" style="background: linear-gradient(to right, #ffd1dc, #ffb6c1);">
+  <h2 class="fade-in">Happy Birthday in Advance! 🎉💖</h2>
+  <p class="fade-in-delay" style="animation-delay:0.5s;">We can’t wait to celebrate you on November 26!</p>
+
+  <div id="countdownContainer">
+    <div class="countBox" id="daysBox">0<br>Days</div>
+    <div class="countBox" id="hoursBox">0<br>Hours</div>
+    <div class="countBox" id="minutesBox">0<br>Minutes</div>
+    <div class="countBox" id="secondsBox">0<br>Seconds</div>
+  </div>
+
+  <button id="surpriseBtn">Click for a special message 💌</button>
+  <p id="surpriseMsg">Thank you for being a good person, and I wish you to always smile and be happy. I love you David💛</p>
+</div>
+
+<script>
+  // Music play button
+  const music = document.getElementById("bgMusic");
+  const playBtn = document.getElementById("playMusicBtn");
+  playBtn.addEventListener("click", function() {
+    music.play();
+    playBtn.style.display = "none";
+  });
+
+  // Birthday Countdown
+  var birthday = new Date("November 26, 2025 00:00:00").getTime();
+  setInterval(function() {
+    var now = new Date().getTime();
+    var distance = birthday - now;
+
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("daysBox").innerHTML = days + "<br>Days";
+    document.getElementById("hoursBox").innerHTML = hours + "<br>Hours";
+    document.getElementById("minutesBox").innerHTML = minutes + "<br>Minutes";
+    document.getElementById("secondsBox").innerHTML = seconds + "<br>Seconds";
+
+    if (distance < 0) {
+      document.getElementById("countdownContainer").innerHTML = "🎉 Happy Birthday! 🎉";
+    }
+  }, 1000);
+
+  // Surprise + confetti
+  document.getElementById("surpriseBtn").addEventListener("click", function() {
+    var msg = document.getElementById("surpriseMsg");
+    msg.style.display = "block";
+
+    for(let i=0;i<50;i++){
+      let confetti = document.createElement('div');
+      confetti.classList.add('confetti');
+      confetti.style.left = Math.random()*100 + 'vw';
+      confetti.style.backgroundColor = 'hsl(' + Math.random()*360 + ', 100%, 70%)';
+      confetti.style.width = confetti.style.height = Math.random()*10 + 5 + 'px';
+      document.body.appendChild(confetti);
+      setTimeout(()=>{confetti.remove();},3000);
+    }
+  });
+</script>
+
+</body>
+</html>
